@@ -1,197 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <meta content="Albatoters &mdash; soundtrack your story. A personal music vlog and listening journal." name="description"/>
-  <title>
-   Featured Artists | Albatoters
-  </title>
-  <link href="style.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="header">
-   <a class="brand" href="index.html">
-    <span class="brand-mark">
-     ♫
-    </span>
-    ALBA
-    <span>
-     TOTERS
-    </span>
-   </a>
-   <nav class="nav" id="siteNav">
-    <a class="" href="index.html">
-     HOME
-    </a>
-    <a class="" href="mood-match.html">
-     MOOD MATCH
-    </a>
-    <a class="active" href="artist.html">
-     ARTISTS
-    </a>
-    <a class="" href="vlog.html">
-     MUSIC STORIES
-    </a>
-    <a class="" href="about.html">
-     ABOUT
-    </a>
-    <a class="" href="contact.html">
-     CONTACT
-    </a>
-   </nav>
-   <div class="header-actions">
-    <button aria-label="Toggle theme" class="icon-btn" id="themeToggle">
-     ☼
-    </button>
-    <button aria-label="Open navigation" class="menu-btn" id="menuToggle">
-     ☰
-    </button>
-   </div>
-  </header>
-  <main>
-   <section class="page-hero wrap">
-    <p class="eyebrow">
-     02 / THE SOUNDTRACK
-    </p>
-    <h1 class="page-title">
-     Featured
-     <em>
-      artists.
-     </em>
-    </h1>
-    <p class="lead">
-     A collection of artists whose music brings different colors, stories, and moods into our everyday lives.
-    </p>
-   </section>
-   <section class="section">
-    <div class="wrap">
-     <div class="toolbar">
-      <input aria-label="Search artists" class="field" id="artistSearch" placeholder="Search an artist..." type="search"/>
-      <span class="muted" id="artistCount">
-       7 artists
-      </span>
-     </div>
-     <div class="grid artist-grid" id="artistGrid">
-      <article class="artist-card" data-artist="the weeknd">
-       <img alt="THE WEEKND" src="images/theweek.jpg"/>
-       <div class="artist-info">
-        <h3>
-         THE WEEKND
-        </h3>
-        <p>
-         Dark, cinematic, modern
-        </p>
-        <a href="artist-the-weeknd.html">
-         EXPLORE ARTIST &nearrow;
-        </a>
-       </div>
-      </article>
-      <article class="artist-card" data-artist="laufey">
-       <img alt="LAUFEY" src="images/Laufey.jpg"/>
-       <div class="artist-info">
-        <h3>
-         LAUFEY
-        </h3>
-        <p>
-         Soft, vintage, elegant
-        </p>
-        <a href="artist-laufey.html">
-         EXPLORE ARTIST &nearrow;
-        </a>
-       </div>
-      </article>
-      <article class="artist-card" data-artist="bruno mars">
-       <img alt="BRUNO MARS" src="images/Bruno.jpg"/>
-       <div class="artist-info">
-        <h3>
-         BRUNO MARS
-        </h3>
-        <p>
-         Fun, retro, energetic
-        </p>
-        <a href="artist-bruno-mars.html">
-         EXPLORE ARTIST &nearrow;
-        </a>
-       </div>
-      </article>
-      <article class="artist-card" data-artist="taylor swift">
-       <img alt="TAYLOR SWIFT" src="images/Taylor.jpg"/>
-       <div class="artist-info">
-        <h3>
-         TAYLOR SWIFT
-        </h3>
-        <p>
-         Romantic, colorful storytelling
-        </p>
-        <a href="artist-taylor-swift.html">
-         EXPLORE ARTIST &nearrow;
-        </a>
-       </div>
-      </article>
-      <article class="artist-card" data-artist="joji">
-       <img alt="JOJI" src="images/Joji.jpg"/>
-       <div class="artist-info">
-        <h3>
-         JOJI
-        </h3>
-        <p>
-         Minimalist, moody, emotional
-        </p>
-        <a href="artist-joji.html">
-         EXPLORE ARTIST &nearrow;
-        </a>
-       </div>
-      </article>
-      <article class="artist-card" data-artist="arthur nery">
-       <img alt="ARTHUR NERY" src="images/baiarthur.jpg"/>
-       <div class="artist-info">
-        <h3>
-         ARTHUR NERY
-        </h3>
-        <p>
-         Smooth, romantic Filipino R&amp;B
-        </p>
-        <a href="artist-arthur-nery.html">
-         EXPLORE ARTIST &nearrow;
-        </a>
-       </div>
-      </article>
-      <article class="artist-card" data-artist="december avenue">
-       <img alt="DECEMBER AVENUE" src="images/mgabai.jpg"/>
-       <div class="artist-info">
-        <h3>
-         DECEMBER AVENUE
-        </h3>
-        <p>
-         Nostalgic, emotional OPM
-        </p>
-        <a href="artist-december-avenue.html">
-         EXPLORE ARTIST &nearrow;
-        </a>
-       </div>
-      </article>
-     </div>
-     <p class="empty hidden" id="artistEmpty">
-      No artist found. Try another name.
-     </p>
-    </div>
-   </section>
-  </main>
-  <footer class="footer wrap">
-   <span>
-    &copy; 2026 ALBATOTERS &middot; SOUNDTRACK YOUR STORY
-   </span>
-   <span>
-    Made for music, memories, and every mood.
-   </span>
-   <a href="contact.html">
-    GET IN TOUCH &nearrow;
-   </a>
-  </footer>
-  <div class="toast" id="toast" role="status">
-  </div>
-  <script src="script.js">
-  </script>
- </body>
-</html>
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore seven Albatoters artists, music stories, curated song categories, and official listening links.">
+<title>Artists & Music Players | Albatoters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head><body>
+<header class="header"><a class="brand" href="index.html"><span class="brand-mark">ϟ</span> ALBA<span>TOTERS</span></a>
+<nav class="nav" id="siteNav"><a href="index.html">HOME</a><a href="mood-match.html">MOOD MATCH</a><a class="active" href="artist.html">ARTISTS</a><a href="vlog.html">MUSIC STORIES</a><a href="about.html">ABOUT</a><a href="contact.html">CONTACT</a></nav>
+<div class="header-actions"><button class="icon-btn" id="themeToggle" aria-label="Toggle theme">☼</button><button class="menu-btn" id="menuToggle" aria-label="Open navigation">☰</button></div></header>
+<main><section class="page-hero wrap artist-hero"><p class="eyebrow">ϟ 02 / THE SOUND UNIVERSE</p><h1 class="page-title">Every artist has<br><em>a story to play.</em></h1>
+<p class="lead">Explore curated song themes, read the feeling behind each artist's sound, and open official music players or song links.</p>
+<div class="sound-note"><span class="pulse-dot"></span> OFFICIAL PLATFORM EMBEDS · SONG LINKS</div></section>
+<section class="section"><div class="wrap"><div class="artist-toolbar"><div><p class="eyebrow">THE ARTIST COLLECTION</p><h2>Choose your <em>sound.</em></h2></div><label class="search-wrap"><span>⌕</span><input class="field" id="artistSearch" type="search" placeholder="Search artists..." aria-label="Search artists"></label></div>
+<p class="artist-count" id="artistCount">7 artists · 7 sound stations</p><div class="artist-list" id="artistGrid">
+<article class="artist-feature" data-artist="the weeknd dark pop · alt r&amp;b">
+<div class="artist-cover"><img src="images/theweek.jpg" alt="The Weeknd"><span class="cover-index">01 / GLOBAL</span></div>
+<div class="artist-details"><div class="artist-kicker">DARK POP · ALT R&B</div><h3>The Weeknd</h3><p>Late-night production, atmospheric synths, and stories about desire, regret, fame, and complicated relationships.</p>
+<div class="song-category"><h4>Love & desire</h4><ul class="song-list"><li><span>Earned It</span><a href="https://open.spotify.com/search/The%20Weeknd%20Earned%20It" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Die For You</span><a href="https://open.spotify.com/search/The%20Weeknd%20Die%20For%20You" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Out of Time</span><a href="https://open.spotify.com/search/The%20Weeknd%20Out%20of%20Time" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>I Feel It Coming</span><a href="https://open.spotify.com/search/The%20Weeknd%20I%20Feel%20It%20Coming" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<div class="song-category"><h4>Heartbreak & late-night</h4><ul class="song-list"><li><span>Call Out My Name</span><a href="https://open.spotify.com/search/The%20Weeknd%20Call%20Out%20My%20Name" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Save Your Tears</span><a href="https://open.spotify.com/search/The%20Weeknd%20Save%20Your%20Tears" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>The Hills</span><a href="https://open.spotify.com/search/The%20Weeknd%20The%20Hills" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>After Hours</span><a href="https://open.spotify.com/search/The%20Weeknd%20After%20Hours" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<h4 class="player-heading">LISTEN TO THE WEEKND</h4><iframe class="music-embed" src="https://open.spotify.com/embed/artist/1Xyo4u8uXC1ZmMpatF05PJ?utm_source=generator&theme=0" title="Official Spotify player" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<a class="platform-link" href="https://open.spotify.com/search/The%20Weeknd" target="_blank" rel="noopener">OPEN THE WEEKND ON SPOTIFY ↗</a>
+</div></article>
+<article class="artist-feature" data-artist="laufey jazz pop · indie">
+<div class="artist-cover"><img src="images/Laufey.jpg" alt="Laufey"><span class="cover-index">02 / GLOBAL</span></div>
+<div class="artist-details"><div class="artist-kicker">JAZZ POP · INDIE</div><h3>Laufey</h3><p>Laufey blends jazz, classical influence, and modern pop into intimate songs filled with romance, nostalgia, and the feeling of an old film.</p>
+<div class="song-category"><h4>Romance & nostalgia</h4><ul class="song-list"><li><span>Valentine</span><a href="https://open.spotify.com/search/Laufey%20Valentine" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>From The Start</span><a href="https://open.spotify.com/search/Laufey%20From%20The%20Start" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Like The Movies</span><a href="https://open.spotify.com/search/Laufey%20Like%20The%20Movies" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Bewitched</span><a href="https://open.spotify.com/search/Laufey%20Bewitched" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<div class="song-category"><h4>Longing & reflection</h4><ul class="song-list"><li><span>Let You Break My Heart Again</span><a href="https://open.spotify.com/search/Laufey%20Let%20You%20Break%20My%20Heart%20Again" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Promise</span><a href="https://open.spotify.com/search/Laufey%20Promise" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Goddess</span><a href="https://open.spotify.com/search/Laufey%20Goddess" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>California and Me</span><a href="https://open.spotify.com/search/Laufey%20California%20and%20Me" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<h4 class="player-heading">LISTEN TO LAUFEY</h4><div class="embed-fallback">Not Available Yet. Artist links and music tracks will be updated soon. Stay tuned!</div>
+<a class="platform-link" href="https://open.spotify.com/search/Laufey" target="_blank" rel="noopener">OPEN LAUFEY ON SPOTIFY ↗</a>
+</div></article>
+<article class="artist-feature" data-artist="bruno mars pop · funk · soul">
+<div class="artist-cover"><img src="images/Bruno.jpg" alt="Bruno Mars"><span class="cover-index">03 / GLOBAL</span></div>
+<div class="artist-details"><div class="artist-kicker">POP · FUNK · SOUL</div><h3>Bruno Mars</h3><p>Bruno Mars brings together soulful vocals, bright pop hooks, funk rhythms, and stories about devotion, regret, and wanting someone back.</p>
+<div class="song-category"><h4>Love songs</h4><ul class="song-list"><li><span>Just the Way You Are</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Just%20the%20Way%20You%20Are" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Marry You</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Marry%20You" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Versace on the Floor</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Versace%20on%20the%20Floor" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Leave the Door Open</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Leave%20the%20Door%20Open" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Treasure</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Treasure" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<div class="song-category"><h4>Sadness & heartbreak</h4><ul class="song-list"><li><span>When I Was Your Man</span><a href="https://open.spotify.com/search/Bruno%20Mars%20When%20I%20Was%20Your%20Man" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>It Will Rain</span><a href="https://open.spotify.com/search/Bruno%20Mars%20It%20Will%20Rain" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Grenade</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Grenade" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Talking to the Moon</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Talking%20to%20the%20Moon" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Too Good to Say Goodbye</span><a href="https://open.spotify.com/search/Bruno%20Mars%20Too%20Good%20to%20Say%20Goodbye" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<h4 class="player-heading">LISTEN TO BRUNO MARS</h4><iframe class="music-embed" src="https://open.spotify.com/embed/artist/0du5cEVh5yTK9QJze8zA0C?utm_source=generator&theme=0" title="Official Spotify player" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<a class="platform-link" href="https://open.spotify.com/search/Bruno%20Mars" target="_blank" rel="noopener">OPEN BRUNO MARS ON SPOTIFY ↗</a>
+</div></article>
+<article class="artist-feature" data-artist="taylor swift pop · storytelling">
+<div class="artist-cover"><img src="images/Taylor.jpg" alt="Taylor Swift"><span class="cover-index">04 / GLOBAL</span></div>
+<div class="artist-details"><div class="artist-kicker">POP · STORYTELLING</div><h3>Taylor Swift</h3><p>Taylor Swift turns personal moments into detailed stories, moving from youthful romance to heartbreak, self-discovery, and growth.</p>
+<div class="song-category"><h4>Love stories</h4><ul class="song-list"><li><span>Lover</span><a href="https://open.spotify.com/search/Taylor%20Swift%20Lover" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Love Story</span><a href="https://open.spotify.com/search/Taylor%20Swift%20Love%20Story" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Enchanted</span><a href="https://open.spotify.com/search/Taylor%20Swift%20Enchanted" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>You Belong With Me</span><a href="https://open.spotify.com/search/Taylor%20Swift%20You%20Belong%20With%20Me" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<div class="song-category"><h4>Heartbreak & growth</h4><ul class="song-list"><li><span>All Too Well</span><a href="https://open.spotify.com/search/Taylor%20Swift%20All%20Too%20Well" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Back to December</span><a href="https://open.spotify.com/search/Taylor%20Swift%20Back%20to%20December" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Cardigan</span><a href="https://open.spotify.com/search/Taylor%20Swift%20Cardigan" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Clean</span><a href="https://open.spotify.com/search/Taylor%20Swift%20Clean" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>You’re On Your Own, Kid</span><a href="https://open.spotify.com/search/Taylor%20Swift%20You’re%20On%20Your%20Own,%20Kid" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<h4 class="player-heading">LISTEN TO TAYLOR SWIFT</h4><iframe class="music-embed" src="https://open.spotify.com/embed/artist/06HL4z0CvFAxyc27GXpf02?utm_source=generator&theme=0" title="Official Spotify player" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>
+<a class="platform-link" href="https://open.spotify.com/search/Taylor%20Swift" target="_blank" rel="noopener">OPEN TAYLOR SWIFT ON SPOTIFY ↗</a>
+</div></article>
+<article class="artist-feature" data-artist="joji alt r&amp;b · lo-fi pop">
+<div class="artist-cover"><img src="images/Joji.jpg" alt="Joji"><span class="cover-index">05 / GLOBAL</span></div>
+<div class="artist-details"><div class="artist-kicker">ALT R&B · LO-FI POP</div><h3>Joji</h3><p>Joji's restrained vocals and atmospheric production explore loneliness, emotional distance, love, and the memories that remain after a relationship changes.</p>
+<div class="song-category"><h4>Love & attachment</h4><ul class="song-list"><li><span>Glimpse of Us</span><a href="https://open.spotify.com/search/Joji%20Glimpse%20of%20Us" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Sanctuary</span><a href="https://open.spotify.com/search/Joji%20Sanctuary" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Like You Do</span><a href="https://open.spotify.com/search/Joji%20Like%20You%20Do" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Yukon (Interlude)</span><a href="https://open.spotify.com/search/Joji%20Yukon%20(Interlude)" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<div class="song-category"><h4>Loneliness & heartbreak</h4><ul class="song-list"><li><span>Slow Dancing in the Dark</span><a href="https://open.spotify.com/search/Joji%20Slow%20Dancing%20in%20the%20Dark" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Die For You</span><a href="https://open.spotify.com/search/Joji%20Die%20For%20You" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Ew</span><a href="https://open.spotify.com/search/Joji%20Ew" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Will He</span><a href="https://open.spotify.com/search/Joji%20Will%20He" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<h4 class="player-heading">LISTEN TO JOJI</h4><div class="embed-fallback">Not Available Yet. Artist links and music tracks will be updated soon. Stay tuned!</div>
+<a class="platform-link" href="https://open.spotify.com/search/Joji" target="_blank" rel="noopener">OPEN JOJI ON SPOTIFY ↗</a>
+</div></article>
+<article class="artist-feature" data-artist="arthur nery opm · r&amp;b">
+<div class="artist-cover"><img src="images/baiarthur.jpg" alt="Arthur Nery"><span class="cover-index">06 / OPM</span></div>
+<div class="artist-details"><div class="artist-kicker">OPM · R&B</div><h3>Arthur Nery</h3><p>Arthur Nery's smooth Filipino R&B sound captures vulnerability, romantic uncertainty, devotion, and the complicated side of love.</p>
+<div class="song-category"><h4>Romance & devotion</h4><ul class="song-list"><li><span>Pagsamo</span><a href="https://open.spotify.com/search/Arthur%20Nery%20Pagsamo" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Take All The Love</span><a href="https://open.spotify.com/search/Arthur%20Nery%20Take%20All%20The%20Love" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Higa</span><a href="https://open.spotify.com/search/Arthur%20Nery%20Higa" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Happy w u</span><a href="https://open.spotify.com/search/Arthur%20Nery%20Happy%20w%20u" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<div class="song-category"><h4>Heartbreak & longing</h4><ul class="song-list"><li><span>Isa lang</span><a href="https://open.spotify.com/search/Arthur%20Nery%20Isa%20lang" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Life Puzzle</span><a href="https://open.spotify.com/search/Arthur%20Nery%20Life%20Puzzle" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>o ninanais</span><a href="https://open.spotify.com/search/Arthur%20Nery%20o%20ninanais" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Cotton Candy</span><a href="https://open.spotify.com/search/Arthur%20Nery%20Cotton%20Candy" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<h4 class="player-heading">LISTEN TO ARTHUR NERY</h4><div class="embed-fallback">Not Available Yet. Artist links and music tracks will be updated soon. Stay tuned!</div>
+<a class="platform-link" href="https://open.spotify.com/search/Arthur%20Nery" target="_blank" rel="noopener">OPEN ARTHUR NERY ON SPOTIFY ↗</a>
+</div></article>
+<article class="artist-feature" data-artist="december avenue opm · alternative rock">
+<div class="artist-cover"><img src="images/mgabai.jpg" alt="December Avenue"><span class="cover-index">07 / OPM</span></div>
+<div class="artist-details"><div class="artist-kicker">OPM · ALTERNATIVE ROCK</div><h3>December Avenue</h3><p>December Avenue pairs emotional lyrics with soaring melodies, telling stories of longing, distance, heartbreak, and memories that are hard to leave behind.</p>
+<div class="song-category"><h4>Love & memories</h4><ul class="song-list"><li><span>Bulong</span><a href="https://open.spotify.com/search/December%20Avenue%20Bulong" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Eroplanong Papel</span><a href="https://open.spotify.com/search/December%20Avenue%20Eroplanong%20Papel" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Huling Sandali</span><a href="https://open.spotify.com/search/December%20Avenue%20Huling%20Sandali" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Dahan</span><a href="https://open.spotify.com/search/December%20Avenue%20Dahan" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<div class="song-category"><h4>Heartbreak & letting go</h4><ul class="song-list"><li><span>Sa Ngalan ng Pag-ibig</span><a href="https://open.spotify.com/search/December%20Avenue%20Sa%20Ngalan%20ng%20Pag-ibig" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Kung &#x27;Di Rin Lang Ikaw</span><a href="https://open.spotify.com/search/December%20Avenue%20Kung%20&#x27;Di%20Rin%20Lang%20Ikaw" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>Sleep Tonight</span><a href="https://open.spotify.com/search/December%20Avenue%20Sleep%20Tonight" target="_blank" rel="noopener">LISTEN ↗</a></li><li><span>This Time</span><a href="https://open.spotify.com/search/December%20Avenue%20This%20Time" target="_blank" rel="noopener">LISTEN ↗</a></li></ul></div>
+<h4 class="player-heading">LISTEN TO DECEMBER AVENUE</h4><div class="embed-fallback">Not Available Yet. Artist links and music tracks will be updated soon. Stay tuned!</div>
+<a class="platform-link" href="https://open.spotify.com/search/December%20Avenue" target="_blank" rel="noopener">OPEN DECEMBER AVENUE ON SPOTIFY ↗</a>
+</div></article></div><p class="empty hidden" id="artistEmpty">No artist found. Try another name.</p></div></section>
+<section class="section"><div class="wrap content-card listening-cta"><p class="eyebrow">KEEP EXPLORING</p><h2>Find the sound that fits your moment.</h2><p>Music can hold a memory, change a mood, or help you put a feeling into words.</p><a class="btn primary" href="mood-match.html">FIND MUSIC BY MOOD ↗</a></div></section></main>
+<footer class="footer wrap"><span>© 2026 ALBATOTERS · SOUNDTRACK YOUR STORY</span><span>Made for music, memories, and every mood.</span><a href="contact.html">GET IN TOUCH ↗</a></footer><div class="toast" id="toast" role="status"></div><script src="script.js"></script></body></html>
