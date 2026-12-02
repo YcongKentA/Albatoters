@@ -1,0 +1,256 @@
+/* ==========================================
+   ALBATOTERS
+   ARTIST PAGES ONLY
+   Load this AFTER style.css
+   ========================================== */
+
+.artist-page {
+    padding: 48px 0 20px;
+}
+
+.back-link {
+    display: inline-block;
+
+    margin-bottom: 26px;
+
+    color: var(--purple);
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+
+    transition: transform 0.3s ease;
+}
+
+.back-link:hover {
+    transform: translateX(-4px);
+}
+
+
+/* ---------- Profile layout ---------- */
+
+.profile {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 42px;
+
+    align-items: start;
+}
+
+.profile-img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+
+    object-fit: cover;
+
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+
+    box-shadow: var(--shadow);
+
+    position: sticky;
+    top: 100px;
+}
+
+.artist-name {
+    font-family: var(--font-heading);
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 600;
+    line-height: 1.02;
+    letter-spacing: -0.06em;
+
+    color: var(--text);
+
+    margin: 12px 0 8px;
+}
+
+.artist-tagline {
+    color: var(--purple);
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* ---------- Description ---------- */
+
+.artist-desc {
+    margin: 22px 0 8px;
+}
+
+.artist-desc p {
+    color: var(--muted);
+
+    font-size: 15px;
+    line-height: 1.95;
+
+    margin-bottom: 14px;
+}
+
+
+/* ---------- Facts ---------- */
+
+.artist-facts {
+    margin: 18px 0 8px;
+}
+
+.artist-facts div {
+    display: flex;
+    gap: 14px;
+
+    padding: 11px 0;
+
+    border-top: 1px solid var(--line);
+
+    font-size: 13px;
+}
+
+.artist-facts div:last-child {
+    border-bottom: 1px solid var(--line);
+}
+
+.artist-facts dt {
+    width: 92px;
+    flex-shrink: 0;
+
+    color: var(--muted);
+}
+
+.artist-facts dd {
+    font-weight: 500;
+}
+
+
+/* ---------- Songs and moods ---------- */
+
+.mini-title {
+    margin: 26px 0 10px;
+
+    color: var(--teal);
+
+    font-family: var(--font-main);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.artist-songs {
+    list-style: none;
+}
+
+.artist-songs li {
+    padding: 9px 0;
+
+    border-bottom: 1px solid var(--line);
+
+    font-size: 14px;
+}
+
+.artist-songs li::before {
+    content: "♫ ";
+
+    color: var(--purple);
+}
+
+.artist-moods {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.artist-mood {
+    padding: 7px 14px;
+
+    border: 1px solid var(--line);
+    border-radius: 99px;
+
+    background: var(--surface);
+
+    font-size: 11px;
+}
+
+
+/* ---------- Previous / next ---------- */
+
+.artist-pager {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-top: 60px;
+    padding-top: 26px;
+
+    border-top: 1px solid var(--line);
+}
+
+.artist-pager a {
+    flex: 1;
+
+    padding: 16px 20px;
+
+    background: var(--surface);
+
+    border: 1px solid var(--line);
+    border-radius: 16px;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.artist-pager a:hover {
+    transform: translateY(-3px);
+
+    border-color: var(--purple);
+}
+
+.artist-pager .next {
+    text-align: right;
+}
+
+.artist-pager small,
+.artist-pager b {
+    display: block;
+}
+
+.artist-pager small {
+    color: var(--muted);
+
+    font-size: 10px;
+    letter-spacing: 0.1em;
+}
+
+.artist-pager b {
+    font-family: var(--font-heading);
+    font-size: 17px;
+}
+
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 820px) {
+
+    .profile {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .profile-img {
+        position: static;
+
+        aspect-ratio: 16 / 11;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .artist-pager {
+        flex-direction: column;
+    }
+
+    .artist-pager .next {
+        text-align: left;
+    }
+
+}
