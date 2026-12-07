@@ -22,7 +22,7 @@ FUNCTIONAL FEATURES
 - Contact form validation and copyable message
 - Responsive layouts and reduced-motion support
 
-CURRENT 60% / 100% SCOPE / LIMITATIONS
+CURRENT 95 / 100% SCOPE / LIMITATIONS
 - This is a front-end project. It does not have a server, database, login, or admin dashboard.
 - Journal entries are stored only in the current browser/device and can be lost if browser storage is cleared.
 - Contact form prepares a message for the visitor to copy; it does not send email automatically because no team email or backend endpoint was provided.
