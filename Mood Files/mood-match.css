@@ -1,0 +1,178 @@
+/* ==========================================
+   MOOD MATCH PAGE STYLES
+   Owner: (your name) - Team Albatoters
+   Loaded AFTER ../style.css, so it only holds
+   the rules that belong to the Mood Match page.
+   ========================================== */
+
+
+/* ---------- 1. MOOD CARD GRID ---------- */
+
+.mood-grid {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.mood-card {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 17px;
+    padding: 20px;
+    text-align: left;
+    cursor: pointer;
+    min-height: 145px;
+    box-shadow: 0 12px 38px rgba(0, 0, 0, 0.14);
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                background 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.mood-card:hover,
+.mood-card.selected {
+    border-color: var(--purple);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 38px rgba(157, 83, 255, 0.16);
+}
+
+.mood-icon {
+    font-size: 25px;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.mood-card b,
+.mood-card small {
+    display: block;
+}
+
+.mood-card b {
+    font-size: 13px;
+}
+
+.mood-card small {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+
+/* ---------- 2. RESULT PANEL ---------- */
+
+.panel {
+    margin-top: 17px;
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: 0 12px 38px rgba(0, 0, 0, 0.14);
+}
+
+
+/* ---------- 3. RESPONSIVE ---------- */
+
+@media (max-width: 900px) {
+    .mood-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .mood-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 390px) {
+    .mood-card {
+        padding: 15px;
+    }
+}
+
+
+/* ---------- 4. MOOD RESULT PAGES (midnight.html, in-love.html, ...) ---------- */
+
+.mood-picks {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 270px));
+}
+
+.mood-picks .artist-info a {
+    display: inline-block;
+    margin-top: 4px;
+}
+
+.mood-picks + .actions {
+    margin-top: 30px;
+}
+
+
+/* ---------- 5. MOOD BACKGROUNDS ----------
+   Each mood page has <body class="mood-...">.
+   Photos live in Mood Files/MoodImages/ (same folder level as this CSS):
+   Midnight.jpg, Inlove.jpg, Goodvibes.jpg, Focusmode.jpg, Unwind.jpg
+   (file names are case-sensitive on GitHub / web hosting)
+   A dark (or light) overlay sits on top so the text stays readable.
+   The colors below are the fallback if a photo is missing. */
+
+body[class*="mood-"] {
+    background-color: var(--mood-base);
+    background-image:
+        var(--mood-overlay),
+        var(--mood-photo),
+        radial-gradient(ellipse at 15% 5%, var(--mood-a), transparent 45%),
+        radial-gradient(ellipse at 90% 40%, var(--mood-b), transparent 45%);
+    background-size: cover, cover, auto, auto;
+    background-position: center, center, center, center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Dark theme overlay */
+body[class*="mood-"] {
+    --mood-overlay: linear-gradient(rgba(8, 6, 20, .50), rgba(8, 6, 20, .78));
+}
+
+/* Photos */
+body.mood-midnight   { --mood-photo: url("MoodImages/Midnight.jpg"); }
+body.mood-in-love    { --mood-photo: url("MoodImages/Inlove.jpg"); }
+body.mood-good-vibes { --mood-photo: url("MoodImages/Goodvibes.jpg"); }
+body.mood-focus-mode { --mood-photo: url("MoodImages/Focusmode.jpg"); }
+body.mood-unwind     { --mood-photo: url("MoodImages/Unwind.jpg"); }
+
+/* Phones ignore fixed backgrounds, so let them scroll normally */
+@media (max-width: 700px) {
+    body[class*="mood-"] {
+        background-attachment: scroll;
+    }
+}
+
+/* Fallback colors */
+/* Dark theme */
+body.mood-midnight   { --mood-base: #050818; --mood-a: rgba(70, 80, 210, .38);  --mood-b: rgba(40, 25, 120, .45); }
+body.mood-in-love    { --mood-base: #1b0a17; --mood-a: rgba(255, 105, 160, .30); --mood-b: rgba(190, 60, 130, .28); }
+body.mood-good-vibes { --mood-base: #1b1006; --mood-a: rgba(255, 160, 60, .30);  --mood-b: rgba(255, 210, 90, .18); }
+body.mood-focus-mode { --mood-base: #061519; --mood-a: rgba(40, 190, 190, .26);  --mood-b: rgba(60, 110, 170, .26); }
+body.mood-unwind     { --mood-base: #120f22; --mood-a: rgba(170, 140, 255, .28); --mood-b: rgba(120, 170, 220, .22); }
+
+/* Light theme overlay (pale, so dark text is readable) */
+:root.light body[class*="mood-"] {
+    --mood-overlay: linear-gradient(rgba(255, 255, 255, .62), rgba(250, 247, 255, .84));
+}
+
+/* Light theme */
+:root.light body.mood-midnight   { --mood-base: #e9ebff; --mood-a: rgba(90, 100, 230, .30);  --mood-b: rgba(60, 40, 160, .18); }
+:root.light body.mood-in-love    { --mood-base: #fff0f6; --mood-a: rgba(255, 110, 165, .32); --mood-b: rgba(210, 80, 150, .18); }
+:root.light body.mood-good-vibes { --mood-base: #fff6e8; --mood-a: rgba(255, 165, 70, .34);  --mood-b: rgba(255, 215, 100, .26); }
+:root.light body.mood-focus-mode { --mood-base: #e8f8f8; --mood-a: rgba(50, 195, 195, .30);  --mood-b: rgba(70, 120, 180, .20); }
+:root.light body.mood-unwind     { --mood-base: #f3efff; --mood-a: rgba(170, 140, 255, .34); --mood-b: rgba(130, 175, 225, .26); }
+
+/* Light theme: darker accent text so it stays readable on the pale backgrounds */
+:root.light body[class*="mood-"] .page-title em {
+    background: linear-gradient(90deg, #6a2fc0, #3d63d0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+:root.light body[class*="mood-"] .eyebrow {
+    color: #6a2fc0;
+}
