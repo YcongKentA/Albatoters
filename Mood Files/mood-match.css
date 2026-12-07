@@ -100,6 +100,15 @@
     margin-top: 4px;
 }
 
+.mood-picks .mood-quote {
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 12px 0 14px;
+    padding-left: 12px;
+    border-left: 2px solid var(--purple);
+}
+
 .mood-picks + .actions {
     margin-top: 30px;
 }
